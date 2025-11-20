@@ -1,0 +1,61 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/images"
+public_folder: "/images"
+
+locale: "ru"
+
+site_url: ""
+
+logo_url: "/images/IMG_4060.JPG"
+
+collections:
+  - name: "site_settings"
+    label: "Настройки сайта"
+    folder: "content"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Название сайта", name: "site_title", widget: "string", default: "Алишер Каримов — ваш ведущий мероприятий" }
+      - { label: "Слоган", name: "hero_sub", widget: "string", default: "Создаю атмосферу праздника, которую вы запомните" }
+      - { label: "WhatsApp (номер)", name: "whatsapp", widget: "string", default: "89586278864" }
+      - { label: "Телефон (заказать звонок)", name: "callback_phone", widget: "string", default: "89586278864" }
+
+  - name: "about"
+    label: "О себе"
+    folder: "content/about"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Заголовок", name: "title", widget: "string", default: "О себе" }
+      - { label: "Текст", name: "body", widget: "text", default: "Более 9 лет веду мероприятия..." }
+      - { label: "Фото фона (hero)", name: "hero_image", widget: "image", required: false }
+
+  - name: "services"
+    label: "Услуги"
+    folder: "content/services"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Название услуги", name: "title", widget: "string" }
+      - { label: "Описание", name: "description", widget: "text" }
+
+  - name: "gallery"
+    label: "Фотогалерея"
+    folder: "content/gallery"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Заголовок", name: "title", widget: "string", default: "Фото" }
+      - { label: "Фото", name: "image", widget: "image" }
+
+  - name: "reviews"
+    label: "Отзывы (видео)"
+    folder: "content/reviews"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Заголовок", name: "title", widget: "string", default: "Видео-отзыв" }
+      - { label: "Видео (файл или URL)", name: "video", widget: "file" }

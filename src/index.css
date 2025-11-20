@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Benzin", sans-serif;
+  background-color: #0e0e0e;
+  color: white;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+a {
+  color: #ffb400;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #ffd97d;
+}
